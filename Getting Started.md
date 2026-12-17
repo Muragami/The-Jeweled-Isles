@@ -64,3 +64,11 @@ What this all means:
  * SC: Spirit Class, the minimum needed roll for certain types of magically attack (not all). Increased by ephemera and magic.
  * HP: Hit Points, when you lose the last of these you do down for the count. Not usually increased but recovered with treatment and natural healing.
  * AP: Animaas Points, these can be spent to power magic you wield or is wielded upon you. No usually increased but recovered by specific rites and rituals.
+
+ Ability Points:
+
+ * For each starting Fortune you get 1 point to spend on abilities. No single ability can start with more points than your character level.
+
+ Starting GP:
+
+ * 20 + 10 Gold per starting Fate.
