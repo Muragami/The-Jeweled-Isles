@@ -17,7 +17,7 @@ You pick a race and a class: Your race gives some adjustments to stats and so on
 
 The class gives bonuses, abilities, and some increases per level (after 1st) as well, the DM will tell you your starting level.
 
- * 1 Fighter: +4 HP, 13 AC (+1 /3), +2 STR, Ability: Fight +2 (+1 /1)
+ * 1 Fighter: 13 AC (+1 /3), +4 HP, +2 STR, Ability: Fight +2 (+1 /1)
  * 2 Rogue: 12 AC (+1 /2), +2 DEX, Ability: Thievery +2 (+1 /2)
  * 3 Cleric: 12 AC (+1 /2), +2 WIS, Ability: Prayer +2 (+1 /2)
  * 4 Wizard: 10 AC (+1 /3), +2 INT, Ability: Magic +2 (+1 /2)
@@ -47,3 +47,20 @@ Finally choose an alignment:
  * Spider Moon: You are loved by the moon. You are cunning and take subtle action often. When your roll is with the moon, you earn fortune. When your roll is with the sun, you earn fate. You may spend fortune to get +2 to cunning rolls during the night.
  * Iron Law: You are dedicated to principles, commonly the Iron Law of the common lands. Do note that the Iron Law is more about conduct and not as laws against crime and such or caring directly about local laws. When you roll any discarded dice you either: earn one fate, or convert one fate to fortune.
  * Mastered Self: You are dedicated to mastery of the self, and have a deep inner calm that is hard to disturb. You may spend any chit to cancel the effect of magic in nonphysical nature, for the duration of a scene. When you succeed in a roll you may choose to fail due failure to act and earn both a fate and fortune.
+
+Some calculations:
+
+Here are the rest of the numbers, though that may also have adjustments, so apply those too
+
+ * HP: 5 + Level + CON
+ * AP: 5 + two highest stats
+ * SC: 8 + two highest ability bonuses
+ * Fate Cap: 2 + Fate gained from character dice.
+ * Fortune Cap: 2 + Fortune gained from character dice.
+
+What this all means:
+
+ * AC: Armor Class, the minimum needed attack roll to be hit physically. Increased by armor and magic.
+ * SC: Spirit Class, the minimum needed roll for certain types of magically attack (not all). Increased by ephemera and magic.
+ * HP: Hit Points, when you lose the last of these you do down for the count. Not usually increased but recovered with treatment and natural healing.
+ * AP: Animaas Points, these can be spent to power magic you wield or is wielded upon you. No usually increased but recovered by specific rites and rituals.
